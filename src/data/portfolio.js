@@ -85,7 +85,7 @@ export const projects = [
     image: '/projetos/treino.webp',
     imageAlt: 'Três telas do app Treino: início, registro de séries e gráfico de evolução',
     liveUrl: 'https://treino-one-sandy.vercel.app/',
-    repoUrl: '', // repositório privado
+    repoUrl: 'https://github.com/ferreira-guhh/treino',
     color: 'electric',
   },
   {

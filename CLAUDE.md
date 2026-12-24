@@ -17,7 +17,7 @@ Idioma de trabalho: português. O Gustavo busca vaga de **full stack júnior / e
 | Financeiro (destaque) | financeiro | no ar, com demonstração | API no Render (plano grátis, dorme). |
 | StoreCore | storecore-ecommerce + bazar-backend (privado) | no ar (demonstração) | Banco é **PostgreSQL**. Nasceu do site feito para a loja da mãe do Gustavo; **não** está em uso real. O login de recrutador só visualiza. |
 | Agromoreli | agromoreli-site | no ar (cliente real) | — |
-| Treino | treino (**privado**) | no ar | Sem botão de código enquanto o repo for privado. |
+| Treino | treino | no ar | — |
 | Vigia de Preço | vigilante-dashboard | só vídeo no LinkedIn | Python/Flask. **Não tem IA.** O Mercado Livre bloqueia a leitura de preços. |
 
 Fora do site por decisão do Gustavo (dez/2026), repositórios mantidos: Life-OS, Portal de Jogos, Game-Vault, Pyflix, Clone do Notion, pix-caixa.
