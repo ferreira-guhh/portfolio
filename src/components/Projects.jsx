@@ -1,5 +1,5 @@
 import { projects } from '../data/portfolio'
-import { GithubIcon, ExternalIcon, PlayIcon } from './Icons'
+import { GithubIcon, ExternalIcon } from './Icons'
 
 const colorMap = {
   electric: {
@@ -24,16 +24,14 @@ const colorMap = {
   },
 }
 
-const isVideo = (url) => /linkedin\.com|youtube\.com|youtu\.be/.test(url)
-
 function ProjectLinks({ project }) {
-  const video = isVideo(project.liveUrl)
+  const label = project.liveUrl.includes('linkedin.com') ? 'Ver post' : 'Ver ao vivo'
   return (
     <div className="flex flex-wrap gap-3">
       <a href={project.liveUrl} target="_blank" rel="noreferrer" className="btn-primary"
-         aria-label={`${video ? 'Ver vídeo' : 'Ver ao vivo'}: ${project.title}`}>
-        {video ? <PlayIcon /> : <ExternalIcon />}
-        {video ? 'Ver vídeo' : 'Ver ao vivo'}
+         aria-label={`${label}: ${project.title}`}>
+        <ExternalIcon />
+        {label}
       </a>
       {project.repoUrl && (
         <a href={project.repoUrl} target="_blank" rel="noreferrer" className="btn-outline"

@@ -12,7 +12,7 @@ description: Atualiza o card de um projeto no portfólio do Gustavo depois que o
    - tecnologias reais → `tags`; funcionalidades reais → `description` e `metrics`;
    - nunca afirme IA, banco, testes ou números que não existam no código.
 3. **Teste o link ao vivo** (`liveUrl`) se houver. 
-   Link do LinkedIn/YouTube vira "demonstração em vídeo" automaticamente.
+   Link do LinkedIn vira botão "Ver post" automaticamente.
 4. **Edite `src/data/portfolio.js`**: mantenha o tom dos outros cards (português, frases curtas,
    foco no problema resolvido). Atualize o print em `public/projetos`.
 5. **Atualize a tabela de status do `CLAUDE.md`** com a nova situação e pendências.

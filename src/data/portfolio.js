@@ -22,7 +22,7 @@ Busco uma vaga júnior ou estágio full stack, com foco em React. Também me ada
 }
 
 // O projeto com `featured: true` vira o destaque. `image` fica em public/projetos (1200x750, WebP).
-// Sem `repoUrl` o botão de código não aparece. `liveUrl` do LinkedIn/YouTube vira botão de vídeo.
+// Sem `repoUrl` o botão de código não aparece. `liveUrl` do LinkedIn vira botão "Ver post".
 export const projects = [
   {
     id: 'financeiro',
@@ -95,7 +95,7 @@ export const projects = [
     description:
       'Painel que reúne preços do Mercado Livre, cotações de criptomoedas e vagas de tecnologia, com alerta quando um preço cai.',
     problem:
-      'Aprender a ler páginas e consumir APIs respeitando limites de requisição. O Mercado Livre passou a bloquear essa leitura, por isso a demonstração está em vídeo.',
+      'Aprender a ler páginas e consumir APIs respeitando limites de requisição. O Mercado Livre passou a bloquear essa leitura, por isso o link leva ao post em que apresentei o projeto.',
     tags: ['Python', 'Flask', 'BeautifulSoup', 'CoinGecko API'],
     image: '/projetos/vigia-de-preco.webp',
     imageAlt: 'Painel do Vigia de Preço com cotações de criptomoedas e lista de vagas',

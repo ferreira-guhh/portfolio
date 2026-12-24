@@ -18,9 +18,9 @@ Idioma de trabalho: português. O Gustavo busca vaga de **full stack júnior / e
 | StoreCore | storecore-ecommerce + bazar-backend (privado) | no ar (demonstração) | Banco é **PostgreSQL**. Nasceu do site feito para a loja da mãe do Gustavo; **não** está em uso real. O login de recrutador só visualiza. |
 | Agromoreli | agromoreli-site | no ar (cliente real) | — |
 | Treino | treino | no ar | — |
-| Vigia de Preço | vigilante-dashboard | só vídeo no LinkedIn | Python/Flask. **Não tem IA.** O Mercado Livre bloqueia a leitura de preços. |
+| Vigia de Preço | vigilante-dashboard | só post no LinkedIn | Python/Flask. **Não tem IA.** O Mercado Livre bloqueia a leitura de preços. |
 
-Fora do site por decisão do Gustavo (dez/2026), repositórios mantidos: Life-OS, Portal de Jogos, Game-Vault, Pyflix, Clone do Notion, pix-caixa.
+Fora do site por decisão do Gustavo (dez/2026), repositórios mantidos: Agendamento-online (barbearia, não chegou a ser entregue), Life-OS (congelado), Portal de Jogos, Game-Vault, Pyflix, Clone do Notion, pix-caixa.
 
 ## Sobre o Gustavo
 - Busca vaga de **Desenvolvedor Full Stack Júnior ou estágio**, com foco em React.
@@ -31,6 +31,6 @@ Fora do site por decisão do Gustavo (dez/2026), repositórios mantidos: Life-OS
 
 ## Convenções
 - Um único projeto com `featured: true`. Prints em `public/projetos` (1200x750, WebP).
-- `liveUrl` do LinkedIn/YouTube vira botão "Ver vídeo". Sem `repoUrl`, o botão de código some.
+- `liveUrl` do LinkedIn vira botão "Ver post". Sem `repoUrl`, o botão de código some.
 - Currículo: edite `curriculo/curriculo.html` e gere o PDF em `public/` com o mesmo nome.
 - Verificar com `npm run build` e checar no celular (375px) sem rolagem lateral.
