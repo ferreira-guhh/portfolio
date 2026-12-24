@@ -2,47 +2,35 @@
 
 Site: https://portifolio-pessoal-lilac.vercel.app/ (deploy na Vercel a partir da branch `main`).
 Stack: React 18 + Vite 5 + Tailwind 3. Todo o conteúdo fica em `src/data/portfolio.js`.
-Idioma de trabalho: português. O Gustavo busca vaga de **estágio / dev júnior**.
+Idioma de trabalho: português. O Gustavo busca vaga de **full stack júnior / estágio**.
 
 ## Como trabalhamos
 - Os projetos são corrigidos um por um, cada um no próprio repositório (`ferreira-guhh/<repo>`),
   muitas vezes em conversas separadas. Quando um projeto fica pronto, o card dele aqui no
-  portfólio é atualizado (descrição, tags, liveUrl, status, prints).
+  portfólio é atualizado (descrição, tags, liveUrl, prints).
 - Antes de afirmar algo num card (tecnologia, banco, funcionalidade), confira no repositório do projeto.
-- Nada de números inventados no site: o Dashboard usa dados reais (API pública do GitHub) e
-  contagens calculadas a partir de `portfolio.js`.
+- Nada de números inventados no site.
 
 ## Status dos projetos (atualize esta tabela ao terminar cada um)
 | Projeto | Repo | Situação | Pendências |
 |---|---|---|---|
-| StoreCore (destaque) | storecore-ecommerce | no ar (demonstração) | Banco é **PostgreSQL**. Nasceu do site real feito para o "Bazar Ana Paula" (loja da mãe do Gustavo); os dados da loja foram trocados por genéricos. **Não** está em uso real pela loja: é demo para recrutadores (tem login de recrutador). |
-| Financeiro | financeiro | em desenvolvimento, já utilizável | Sem deploy ainda (`liveUrl` vazio). Tem prints em `docs/screenshots`. |
+| Financeiro (destaque) | financeiro | no ar, com demonstração | API no Render (plano grátis, dorme). |
+| StoreCore | storecore-ecommerce + bazar-backend (privado) | no ar (demonstração) | Banco é **PostgreSQL**. Nasceu do site feito para a loja da mãe do Gustavo; **não** está em uso real. O login de recrutador só visualiza. |
 | Agromoreli | agromoreli-site | no ar (cliente real) | — |
-| Vigia de Preço | vigilante-dashboard | só vídeo no LinkedIn | Python/Flask. **Não tem IA.** Plano: publicar online e trocar o `liveUrl`. |
-| Life-OS | life-os (há também life-os-lite) | em manutenção | Corrigir e tirar `status: 'maintenance'`. |
-| Portal de Jogos | portal-de-jogos (**privado**) / portal-de-jogosv2 (público) | em manutenção | Repo atual é privado → link "código" quebra. Avaliar trocar pelo v2. |
-| Game-Vault, Pyflix | game-vault, pyflix | só vídeo no LinkedIn | Talvez publicar online. |
-| Clone do Notion | clone-notion | **removido** do portfólio (decisão do Gustavo) | — |
-| pix-caixa | pix-caixa | **não entra** no portfólio (sistema de uso interno da loja) | — |
+| Treino | treino (**privado**) | no ar | Sem botão de código enquanto o repo for privado. |
+| Vigia de Preço | vigilante-dashboard | só vídeo no LinkedIn | Python/Flask. **Não tem IA.** O Mercado Livre bloqueia a leitura de preços. |
 
-## Pendências gerais
-- Currículo: está em `public/curriculo-gustavo-ferreira.pdf` (botões no topo e no contato). Para
-  atualizar, substitua o arquivo com o mesmo nome. A versão atual tem pendências: cabeçalho com nome
-  sobreposto ao telefone, "3º semestre" desatualizado, link bazaranapaula.com.br fora do ar (404),
-  StoreCore descrito como freelance "Atual" (no portfólio é demo) e erros de digitação.
-- Foto no "Sobre" — o Gustavo vai enviar.
-- O Gustavo estagia na área de informática desde jun/2026 (detalhes virão no documento de contexto).
-  Revisar o selo "disponível para estágio" quando esse contexto chegar. **Nunca** publicar dados
-  pessoais (CPF, RG, endereço, bolsa) de documentos que ele enviar.
-- Sistema de Agendamento (barbearia), repo `Agendamento-online` (privado): está no currículo mas não
-  no portfólio — avaliar incluir.
-- Bio e linha do tempo (`timeline` em `portfolio.js`): o Gustavo vai mandar um documento com o
-  que aconteceu desde 2026 Q2 — atualizar tudo no final. Em jan/2027 começa o 5º semestre de CC (UNIP).
-- Atualizar dependências (React 19, Vite, Tailwind 4) — baixa prioridade.
+Fora do site por decisão do Gustavo (dez/2026), repositórios mantidos: Life-OS, Portal de Jogos, Game-Vault, Pyflix, Clone do Notion, pix-caixa.
+
+## Sobre o Gustavo
+- Busca vaga de **Desenvolvedor Full Stack Júnior ou estágio**, com foco em React.
+- Em jan/2027 começa o 5º semestre de Ciência da Computação (UNIP).
+- O estágio atual (desde jun/2026) **não é na área de informática**: não apresentar como experiência em TI.
+- Desenvolve sistemas em dupla com um amigo: ele cuida das ideias, o Gustavo do front, back e banco.
+- **Nunca** publicar dados pessoais (CPF, RG, endereço, bolsa).
 
 ## Convenções
-- `status: 'maintenance'` → selo "em atualização" e esconde o link ao vivo.
-- `status: 'development'` → selo "em desenvolvimento · já utilizável".
-- `liveUrl` do LinkedIn/YouTube vira automaticamente botão de "demonstração em vídeo".
-- `githubHiddenRepos` esconde repositórios da "atividade recente" do Dashboard.
-- Verificar com `npm run build` e checar no celular (390px) sem rolagem lateral.
+- Um único projeto com `featured: true`. Prints em `public/projetos` (1200x750, WebP).
+- `liveUrl` do LinkedIn/YouTube vira botão "Ver vídeo". Sem `repoUrl`, o botão de código some.
+- Currículo: edite `curriculo/curriculo.html` e gere o PDF em `public/` com o mesmo nome.
+- Verificar com `npm run build` e checar no celular (375px) sem rolagem lateral.

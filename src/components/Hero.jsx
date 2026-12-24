@@ -96,11 +96,11 @@ export default function Hero() {
                           bg-white/[0.04] border border-white/[0.08] backdrop-blur-sm
                           animate-fade-in">
             <span className="w-2 h-2 rounded-full bg-electric-400 animate-pulse" aria-hidden="true" />
-            <span className="text-sm font-mono text-white/60">
-              disponível para estágio
+            <span className="text-sm font-mono text-white/60 whitespace-nowrap">
+              disponível para vagas
             </span>
-            <span className="text-white/20">·</span>
-            <span className="text-sm font-mono text-electric-400">
+            <span className="hidden sm:inline text-white/20" aria-hidden="true">·</span>
+            <span className="hidden sm:inline text-sm font-mono text-electric-400">
               {profile.location}
             </span>
           </div>
@@ -165,7 +165,7 @@ export default function Hero() {
               <span className="w-6 h-px bg-white/20" />
               <span className="w-4 h-px bg-white/20" />
             </div>
-            scroll para explorar
+            role para ver os projetos
           </div>
         </div>
       </div>

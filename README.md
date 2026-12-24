@@ -1,5 +1,7 @@
 # Portfólio Pessoal
 
+**No ar:** https://portifolio-pessoal-lilac.vercel.app
+
 Portfolio moderno construído com **React + Vite + Tailwind CSS**.
 
 ## 🚀 Como rodar localmente
@@ -20,12 +22,11 @@ npm run dev
 Edite o arquivo `src/data/portfolio.js`:
 
 - **`profile`** — seu nome, bio, links do GitHub/LinkedIn, email
-- **`projects`** — seus projetos (título, descrição, links, tecnologias)
+- **`projects`** — seus projetos (título, descrição, links, tecnologias e print em `public/projetos`, 1200x750 WebP)
 - **`skills`** — suas habilidades e nível (`'dia a dia'`, `'confortável'` ou `'estudando'`)
-- **`timeline`** — linha do tempo exibida no Dashboard
-- **`githubHiddenRepos`** — repositórios que não devem aparecer na atividade recente
+- **`timeline`** — linha do tempo exibida na seção Skills
 
-Os números e a atividade do Dashboard são calculados automaticamente (a partir dos projetos e da API pública do GitHub).
+O currículo é gerado a partir de `curriculo/curriculo.html`: edite, abra no navegador e imprima em PDF por cima de `public/curriculo-gustavo-ferreira.pdf`.
 
 ## 📦 Build para produção
 
@@ -58,7 +59,9 @@ vercel --prod
 
 ```
 portfolio/
+├── curriculo/              ← fonte do currículo
 ├── public/
+│   ├── projetos/           ← prints dos projetos
 │   ├── favicon.svg
 │   └── og-image.png        ← imagem de preview ao compartilhar o link
 ├── src/
@@ -68,7 +71,6 @@ portfolio/
 │   │   ├── About.jsx
 │   │   ├── Projects.jsx
 │   │   ├── Skills.jsx
-│   │   ├── Dashboard.jsx
 │   │   ├── Contact.jsx
 │   │   ├── Icons.jsx
 │   │   └── Footer.jsx
@@ -91,5 +93,4 @@ portfolio/
 - React 18
 - Vite 5
 - Tailwind CSS 3
-- Lucide React (ícones)
 - Syne + DM Sans + JetBrains Mono (Google Fonts)

@@ -14,7 +14,7 @@ export default function Contact() {
         {/* Header */}
         <div className="reveal mb-6">
           <p className="font-mono text-sm text-electric-400 mb-3">
-            <span className="text-white/40">05. </span>contato
+            <span className="text-white/40">04. </span>contato
           </p>
         </div>
 
@@ -25,18 +25,10 @@ export default function Contact() {
           </span>
         </h2>
 
-        <p className="reveal reveal-delay-1 text-xl text-white/50 leading-relaxed max-w-xl mx-auto mb-12">
-          Estou em busca de uma oportunidade como{' '}
-          <span className="bg-gradient-to-r from-electric-300 via-electric-400 to-violet-400 bg-clip-text text-transparent text-glow-electric">
-            Desenvolvedor J&uacute;nior
-          </span>{' '}
-          ou{' '}
-          <span className="bg-gradient-to-r from-electric-300 via-electric-400 to-violet-400 bg-clip-text text-transparent text-glow-electric">
-            Estagi&aacute;rio
-          </span>{' '}
-          para aplicar minha base t&eacute;cnica e evoluir junto com um time experiente. Se a sua empresa busca
-          algu&eacute;m focado em resolu&ccedil;&atilde;o de problemas reais e entrega de valor desde o primeiro dia,
-          vamos conversar.
+        <p className="reveal reveal-delay-1 text-xl text-white/65 leading-relaxed max-w-xl mx-auto mb-12">
+          Busco uma vaga de{' '}
+          <span className="text-electric-300">Desenvolvedor Full Stack J&uacute;nior</span> ou{' '}
+          <span className="text-electric-300">est&aacute;gio</span>, com foco em React. Me chame por e-mail ou WhatsApp.
         </p>
 
         {/* CTAs */}
@@ -85,6 +77,7 @@ export default function Contact() {
             <div className="text-left">
               <p className="font-display font-semibold text-white">{profile.name}</p>
               <p className="text-sm text-white/55">{profile.role}</p>
+              <p className="text-sm text-white/55">{profile.location}</p>
             </div>
             {profile.availableForWork && (
               <span

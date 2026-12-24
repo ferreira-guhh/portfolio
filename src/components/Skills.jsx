@@ -1,4 +1,4 @@
-import { skills, skillLevels } from '../data/portfolio'
+import { skills, skillLevels, timeline } from '../data/portfolio'
 
 const categories = [
   { key: 'frontend', label: 'Frontend',    color: 'electric', desc: 'Interface & experiência' },
@@ -27,10 +27,10 @@ function LevelDots({ count, color }) {
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-28 relative">
+    <section id="skills" className="py-20 md:py-28 relative">
       <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
-        <div className="reveal mb-16">
+        <div className="reveal mb-12">
           <p className="font-mono text-sm text-electric-400 mb-3">
             <span className="text-white/40">03. </span>habilidades
           </p>
@@ -69,7 +69,7 @@ export default function Skills() {
                         {skill.name}
                       </span>
                       <span className="flex items-center gap-2">
-                        <span className="text-[11px] font-mono text-white/45">{lvl.label}</span>
+                        <span className="text-[11px] font-mono text-white/55 text-right">{lvl.label}</span>
                         <LevelDots count={lvl.dots} color={color} />
                       </span>
                     </li>
@@ -80,28 +80,20 @@ export default function Skills() {
           ))}
         </div>
 
-        {/* Extra technologies cloud */}
-        <div className="reveal mt-12">
-          <p className="text-xs font-mono text-white/45 mb-4 text-center">
-            outras tecnologias que já usei
-          </p>
-          <div className="flex flex-wrap justify-center gap-2">
-            {[
-              'HTML5', 'CSS3', 'JavaScript ES2024', 'Axios', 'Zod',
-              'React Hook Form', 'Zustand', 'Chart.js', 'Cheerio',
-              'JWT', 'bcrypt', 'Mongoose', 'dotenv', 'Fastify', 'Drizzle ORM',
-              'TanStack Query', 'Recharts', 'Flask', 'BeautifulSoup', 'Vitest',
-            ].map((tech) => (
-              <span
-                key={tech}
-                className="text-xs font-mono text-white/55 bg-white/[0.03]
-                           border border-white/[0.06] px-3 py-1.5 rounded-full
-                           hover:text-white/80 hover:border-white/15 transition-colors"
-              >
-                {tech}
-              </span>
+        <div className="reveal mt-12 card-glass rounded-2xl p-6 border border-white/[0.06]">
+          <h3 className="text-sm font-mono text-white/60 mb-6">linha do tempo</h3>
+          <ol>
+            {timeline.map((item) => (
+              <li key={item.date} className="flex gap-4 mb-5 last:mb-0">
+                <span aria-hidden="true" className="timeline-dot mt-1 flex-shrink-0"
+                      style={{ background: item.color, boxShadow: `0 0 0 3px ${item.color}30` }} />
+                <div>
+                  <p className="text-xs font-mono text-white/55 mb-0.5">{item.date}</p>
+                  <p className="text-sm text-white/75">{item.event}</p>
+                </div>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </div>
     </section>

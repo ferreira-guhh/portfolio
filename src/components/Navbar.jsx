@@ -2,10 +2,9 @@ import { useState, useEffect } from 'react'
 import { profile } from '../data/portfolio'
 
 const navItems = [
-  { label: 'Sobre',      href: '#sobre'    },
   { label: 'Projetos',   href: '#projetos' },
+  { label: 'Sobre',      href: '#sobre'    },
   { label: 'Skills',     href: '#skills'   },
-  { label: 'Dashboard',  href: '#dashboard'},
   { label: 'Contato',    href: '#contato'  },
 ]
 

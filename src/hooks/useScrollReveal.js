@@ -10,7 +10,7 @@ export function useScrollReveal() {
           }
         })
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { rootMargin: '0px 0px 15% 0px' } // começa um pouco antes de aparecer, para não deixar área vazia
     )
 
     const elements = document.querySelectorAll('.reveal')

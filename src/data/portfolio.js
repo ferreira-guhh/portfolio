@@ -5,14 +5,14 @@
 export const profile = {
   name: 'Gustavo Ferreira Alexandrino',
   shortName: 'Gustavo Ferreira', // usado no destaque do topo (fica melhor no celular)
-  role: 'Desenvolvedor Frontend',
-  tagline: 'Transformo ideias em interfaces que as pessoas realmente usam.',
-  bio: `Sou estudante de Ciência da Computação (concluindo o 4º semestre) e desenvolvedor frontend focado no ecossistema React. Mais do que escrever código, gosto de criar aplicações robustas que entregam uma experiência fluida e resolvem problemas complexos, unindo estética e performance.
+  role: 'Desenvolvedor Full Stack Júnior',
+  tagline: 'Construo aplicações web completas: da interface em React à API e ao banco de dados.',
+  bio: `Sou estudante de Ciência da Computação na UNIP, a caminho do 5º semestre, e desenvolvo aplicações web de ponta a ponta. Trabalho principalmente com React, TypeScript, Node.js e PostgreSQL.
 
-Recentemente, arquitetei e desenvolvi de ponta a ponta uma plataforma completa de e-commerce. O projeto engloba desde a jornada do usuário no catálogo e carrinho até um painel administrativo completo para gestão, validando minha capacidade de lidar com arquiteturas reais. Além disso, possuo vivência prática colaborando na estruturação de sistemas SaaS em equipe.
+Aprendo construindo. Já coloquei no ar o site de um cliente real, fiz um gerenciador financeiro com testes automatizados e desenvolvo sistemas em dupla com um amigo: ele cuida das ideias e do produto, eu cuido do front-end, do back-end e do banco de dados.
 
-Atualmente, busco uma oportunidade como Desenvolvedor Júnior ou Estagiário, onde eu possa agregar valor imediato em times de produto e continuar minha evolução técnica em direção ao desenvolvimento full stack.`,
-  location: 'Brasil',
+Busco uma vaga júnior ou estágio full stack, com foco em React. Também me adapto bem a outras linguagens e ferramentas.`,
+  location: 'São José do Rio Preto e região, SP',
   availableForWork: true,
   email: 'gualexandrino13@gmail.com',
   github: 'https://github.com/ferreira-guhh',
@@ -21,134 +21,87 @@ Atualmente, busco uma oportunidade como Desenvolvedor Júnior ou Estagiário, on
   resumeUrl: '/curriculo-gustavo-ferreira.pdf', // troque o arquivo em public/ para atualizar
 }
 
+// O projeto com `featured: true` vira o destaque. `image` fica em public/projetos (1200x750, WebP).
+// Sem `repoUrl` o botão de código não aparece. `liveUrl` do LinkedIn/YouTube vira botão de vídeo.
 export const projects = [
   {
-    id: 1,
-    title: 'StoreCore - Plataforma E-commerce B2C',
-    subtitle: 'Arquitetura Full Stack',
+    id: 'financeiro',
+    title: 'Financeiro',
+    subtitle: 'Gestão financeira pessoal',
     description:
-      'Plataforma completa de e-commerce que nasceu de um site real feito para uma loja de família e foi adaptada, com dados genéricos, para demonstração. Contempla desde a navegação, busca e carrinho do usuário final até a integração com um back-end próprio e um painel administrativo.',
+      'Controle completo do dinheiro: contas, cartões, parcelas, contas fixas, metas e investimentos, com previsão de saldo, simulador "E se?" e importação de extratos.',
     problem:
-      'O desafio principal foi projetar uma arquitetura capaz de gerenciar múltiplos estados complexos (sessão de usuário, persistência de carrinho) e garantir o consumo eficiente de uma API RESTful construída em Node.js com banco de dados PostgreSQL.',
-    tags: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'REST API'],
+      'Fazer conta com dinheiro sem erro de arredondamento. Os valores ficam em NUMERIC no banco, nunca em ponto flutuante, e a fatura é sempre calculada a partir dos lançamentos.',
+    tags: ['React', 'TypeScript', 'Node.js', 'Fastify', 'PostgreSQL', 'Drizzle ORM', 'Vitest'],
     featured: true,
+    image: '/projetos/financeiro.webp',
+    imageAlt: 'Tela inicial do Financeiro com orçamento livre, saldo das contas e divisão dos gastos do mês',
+    liveUrl: 'https://financeiro-phi-cyan.vercel.app/',
+    repoUrl: 'https://github.com/ferreira-guhh/financeiro',
+    color: 'electric',
+    metrics: ['85 testes automatizados', 'Importa CSV, OFX e Excel', 'Simulador "E se?"'],
+    tip: 'Clique em "Ver demonstração com dados fictícios" para entrar sem criar conta. O servidor é gratuito e pode levar até 1 minuto para acordar.',
+  },
+  {
+    id: 'storecore',
+    title: 'StoreCore',
+    subtitle: 'E-commerce full stack',
+    description:
+      'Loja virtual com catálogo, busca, carrinho, favoritos, pedido pelo WhatsApp e painel administrativo. Nasceu de um site feito para a loja da minha família e virou uma demonstração com marca genérica.',
+    problem:
+      'Dar autonomia para a loja cuidar de produtos, destaques e banner sem mexer no código, com o painel protegido por login e perfis de acesso.',
+    tags: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'PostgreSQL', 'REST API'],
+    image: '/projetos/storecore.webp',
+    imageAlt: 'Painel administrativo do StoreCore com totais e lista de produtos',
     liveUrl: 'https://storecore-ecommerce.vercel.app/',
     repoUrl: 'https://github.com/ferreira-guhh/storecore-ecommerce',
-    highlight: 'Sistemas Complexos End-to-End',
-    color: 'electric',
-    metrics: ['Fluxo completo de Checkout', 'Gerenciamento de estado global', 'Painel administrativo integrado'],
-    recruiterTip: 'No rodapé do e-commerce, clique no ícone de cadeado (🔓) e use o login de Recrutador para explorar o Painel Administrativo.',
+    color: 'pink',
+    tip: 'Para ver o painel, clique no cadeado do rodapé e em "Acessar como Recrutador". A primeira visita pode levar até 1 minuto.',
   },
   {
-    id: 9,
-    title: 'Financeiro',
-    subtitle: 'Gestão financeira pessoal full stack',
+    id: 'agromoreli',
+    title: 'Agromoreli',
+    subtitle: 'Cliente real',
     description:
-      'Gerenciador financeiro completo: livro-caixa, contas e cartões, parcelamentos, contas fixas, metas, investimentos, relatórios, previsão de caixa, simulador "E se?" e importação de extratos bancários.',
+      'Site e catálogo digital de uma loja de fertilizantes, com painel para o cliente cadastrar os produtos e contato direto pelo WhatsApp.',
     problem:
-      'Modelar regras financeiras reais sem erros de arredondamento: valores em NUMERIC (nunca float), constraints no banco e fatura sempre calculada a partir dos lançamentos.',
-    tags: ['React', 'TypeScript', 'Fastify', 'PostgreSQL', 'Drizzle ORM', 'Zod', 'TanStack Query', 'Recharts'],
-    featured: false,
-    liveUrl: '',
-    repoUrl: 'https://github.com/ferreira-guhh/financeiro',
-    highlight: 'Full Stack + TypeScript',
-    color: 'electric',
-    status: 'development',
-    metrics: ['82 testes automatizados', 'Importação CSV/OFX/Excel', 'Simulador "E se?"'],
-  },
-  {
-    id: 2,
-    title: 'Site Comercial - Agromoreli',
-    subtitle: 'Presença digital para agronegócio',
-    description:
-      'Desenvolvimento do site oficial e catálogo digital para a loja Agromoreli. A aplicação foi estruturada para apresentar os produtos de forma clara, rápida e acessível para o público-alvo, priorizando performance e usabilidade em dispositivos móveis.',
-    problem:
-      'Demonstra a capacidade de levantar requisitos diretamente com um cliente real, desenhando uma arquitetura front-end que valoriza a marca e facilita a jornada do usuário.',
-    tags: ['React', 'Framer Motion', 'Tailwind CSS', 'React Router', 'Vite'],
-    featured: false,
+      'Levantar com o cliente o que ele precisava e entregar um catálogo rápido no celular, que ele mesmo atualiza, inclusive com envio de várias imagens de uma vez.',
+    tags: ['React', 'Tailwind CSS', 'Firebase', 'Framer Motion', 'React Router'],
+    image: '/projetos/agromoreli.webp',
+    imageAlt: 'Página inicial do site da Agromoreli Fertilizantes',
     liveUrl: 'https://agromoreli-site.vercel.app/',
     repoUrl: 'https://github.com/ferreira-guhh/agromoreli-site',
-    highlight: 'Catálogo + Animações',
-    color: 'violet',
-    metrics: ['Mobile-first', 'Estado global', 'Animações suaves'],
-  },
-  {
-    id: 3,
-    title: 'Vigia de Preço',
-    subtitle: 'Dashboard de monitoramento',
-    description:
-      'Aplicação web em Python que monitora preços de produtos do Mercado Livre via web scraping, cotações de criptomoedas e vagas de tecnologia em tempo real, com alerta quando um preço cai.',
-    problem:
-      'Evitar a checagem manual diária de preços e lidar com limites de requisição das APIs usando requisições em lote.',
-    tags: ['Python', 'Flask', 'BeautifulSoup', 'Requests', 'CoinGecko API', 'Bootstrap'],
-    featured: false,
-    liveUrl: 'https://www.linkedin.com/posts/gustavo-ferreira-alexandrino_python-flask-automation-activity-7405524969369030656-CN1b?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE20EjgB01fVD0O4Y8GBatPAdDWkNi6FPOE',
-    repoUrl: 'https://github.com/ferreira-guhh/vigilante-dashboard',
-    highlight: 'Automação + Scraping',
     color: 'teal',
-    metrics: ['Alertas de queda de preço', 'Cripto e vagas em tempo real', 'Multi-produto'],
   },
-]
-
-// ─── Projetos extras (aparecem ao clicar "Ver mais") ───
-export const extraProjects = [
   {
-    id: 4,
-    title: 'Life-OS',
-    subtitle: 'Organização pessoal',
+    id: 'treino',
+    title: 'Treino',
+    subtitle: 'App instalável (PWA)',
     description:
-      'Organização pessoal. Aplicativo para gerenciamento de tarefas, metas e hábitos. Interface intuitiva com visualização de progresso e integração com calendário.',
+      'App de musculação para o celular: fichas, cronômetro de descanso, registro de corridas, histórico e gráficos de evolução. Funciona sem internet.',
     problem:
-      'Ajudar usuários a manterem o foco e a produtividade, centralizando todas as suas atividades em um único lugar.',
-    tags: ['React', 'Redux', 'Tailwind CSS', 'D3.js', 'Supabase'],
-    featured: false,
-    liveUrl: 'https://life-os-gamma-three.vercel.app/',
-    repoUrl: 'https://github.com/ferreira-guhh/life-os',
-    highlight: 'Produtividade + Visualização',
-    color: 'pink',
-    status: 'maintenance',
-    metrics: ['Gestão de tarefas', 'Metas e hábitos', 'Visualização de progresso'],
+      'Sugerir a carga do próximo treino a partir do último e guardar tudo no próprio aparelho, sem conta nem servidor, com exportação de backup.',
+    tags: ['React', 'TypeScript', 'PWA', 'IndexedDB', 'Recharts', 'Vitest'],
+    image: '/projetos/treino.webp',
+    imageAlt: 'Três telas do app Treino: início, registro de séries e gráfico de evolução',
+    liveUrl: 'https://treino-one-sandy.vercel.app/',
+    repoUrl: '', // repositório privado
+    color: 'electric',
   },
   {
-    id: 6,
-    title: 'Game-Vault',
-    subtitle: 'Catálogo de jogos',
+    id: 'vigia-de-preco',
+    title: 'Vigia de Preço',
+    subtitle: 'Estudo em Python',
     description:
-      'Aplicação que consome a RAWG Games API para exibir um catálogo de jogos. Permite filtrar por gênero, plataforma e popularidade, além de mostrar detalhes de cada jogo.',
-    tags: ['React', 'RAWG API', 'Axios', 'Tailwind CSS'],
-    liveUrl: 'https://www.linkedin.com/posts/gustavo-ferreira-alexandrino_reactjs-frontend-javascript-ugcPost-7405460161336897538-mLbG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE20EjgB01fVD0O4Y8GBatPAdDWkNi6FPOE',
-    repoUrl: 'https://github.com/ferreira-guhh/game-vault',
-    highlight: 'API + Filtragem',
+      'Painel que reúne preços do Mercado Livre, cotações de criptomoedas e vagas de tecnologia, com alerta quando um preço cai.',
+    problem:
+      'Aprender a ler páginas e consumir APIs respeitando limites de requisição. O Mercado Livre passou a bloquear essa leitura, por isso a demonstração está em vídeo.',
+    tags: ['Python', 'Flask', 'BeautifulSoup', 'CoinGecko API'],
+    image: '/projetos/vigia-de-preco.webp',
+    imageAlt: 'Painel do Vigia de Preço com cotações de criptomoedas e lista de vagas',
+    liveUrl: 'https://www.linkedin.com/posts/gustavo-ferreira-alexandrino_python-flask-automation-activity-7405524969369030656-CN1b',
+    repoUrl: 'https://github.com/ferreira-guhh/vigilante-dashboard',
     color: 'violet',
-  },
-  {
-    id: 7,
-    title: 'Pyflix',
-    subtitle: 'Catálogo de filmes',
-    description:
-      'Aplicação que consome a API do The Movie Database (TMDb) para exibir um catálogo de filmes. Permite filtrar por gênero, ano e popularidade, além de mostrar detalhes de cada filme.',
-    tags: ['Python', 'Flask', 'TMDb API', 'SQLite'],
-    liveUrl: 'https://www.linkedin.com/posts/gustavo-ferreira-alexandrino_python-react-fullstack-ugcPost-7405724218136539137-AB_i?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE20EjgB01fVD0O4Y8GBatPAdDWkNi6FPOE',
-    repoUrl: 'https://github.com/ferreira-guhh/pyflix',
-    highlight: 'API + Filtragem',
-    color: 'blue',
-  },
-  {
-    id: 8,
-    title: 'Portal de Jogos',
-    subtitle: 'Diversão interativa',
-    description:
-      'Coleção de jogos clássicos desenvolvidos para explorar lógica de programação, algoritmos e animações fluidas no front-end.',
-    problem:
-      'Explorar lógica de jogo, algoritmos de IA simples e animações interativas com React puro.',
-    tags: ['React', 'Framer Motion', 'LocalStorage', 'Tailwind CSS'],
-    featured: false,
-    liveUrl: '#',
-    repoUrl: 'https://github.com/ferreira-guhh/portal-de-jogos',
-    highlight: 'IA + Animações',
-    color: 'pink',
-    status: 'maintenance',
-    metrics: ['IA no Jogo da Velha', 'Ranking local', 'Menu unificado'],
   },
 ]
 
@@ -162,11 +115,11 @@ export const skillLevels = {
 export const skills = {
   frontend: [
     { name: 'React',         level: 'dia a dia' },
+    { name: 'TypeScript',    level: 'confortável' },
     { name: 'Tailwind CSS',  level: 'dia a dia' },
     { name: 'Vite',          level: 'dia a dia' },
     { name: 'Framer Motion', level: 'confortável' },
     { name: 'React Router',  level: 'confortável' },
-    { name: 'TypeScript',    level: 'confortável' },
   ],
   backend: [
     { name: 'REST APIs', level: 'dia a dia' },
@@ -186,24 +139,12 @@ export const skills = {
   ],
 }
 
-// Linha do tempo (Dashboard) — atualize conforme for evoluindo
+// Linha do tempo (seção Skills) — atualize conforme for evoluindo
 export const timeline = [
+  { date: '2026 Q4', event: 'Financeiro no ar, com testes automatizados, e primeira versão do Treino, um app que funciona sem internet.', color: '#00aed4' },
   { date: '2026 Q1', event: 'Entrega do sistema para o Bazar Ana Paula e avanços práticos no 3º semestre de Ciência da Computação na UNIP.', color: '#00aed4' },
   { date: '2025 Q4', event: 'Desenvolvimento do catálogo do Agromoreli e arquitetura de um e-commerce funcional com carrinho.', color: '#7c5cfc' },
   { date: '2025 Q3', event: 'Construção do Vigia de Preço com scraping automatizado e integrações de API.', color: '#14b8a6' },
   { date: '2025 Q2', event: 'Criação do Portal de Jogos com IA local (Jogo da Velha) para solidificar lógica em JavaScript puro.', color: '#ec4899' },
   { date: '2025 Q1', event: 'Primeiros projetos estruturais com React e Tailwind, unindo estética e responsividade.', color: '#64748b' },
-]
-
-// Usuário do GitHub para os dados reais do Dashboard
-export const githubUser = 'ferreira-guhh'
-
-// Repositórios que NÃO aparecem na "atividade recente" do Dashboard
-// (trabalhos de outras matérias, etc.). Edite à vontade.
-export const githubHiddenRepos = [
-  'portfolio',
-  'homem-sociedade',
-  'bioquimica',
-  'microbiologia',
-  'trabaldo-mat.finaly',
 ]

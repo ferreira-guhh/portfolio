@@ -4,7 +4,6 @@ import Hero      from './components/Hero'
 import About     from './components/About'
 import Projects  from './components/Projects'
 import Skills    from './components/Skills'
-import Dashboard from './components/Dashboard'
 import Contact   from './components/Contact'
 import Footer    from './components/Footer'
 import { useScrollReveal } from './hooks/useScrollReveal'
@@ -40,10 +39,9 @@ export default function App() {
 
         <main>
           <Hero />
-          <About />
           <Projects />
+          <About />
           <Skills />
-          <Dashboard />
           <Contact />
         </main>
 

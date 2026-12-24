@@ -161,16 +161,6 @@ h1, h2, h3, h4, h5, h6 {
   50% { opacity: 0.5; }
 }
 
-/* ── Stat counter ── */
-.stat-number {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  background: linear-gradient(135deg, #00c8f0, #7c5cfc);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
 /* ── Timeline dot ── */
 .timeline-dot {
   width: 10px;
@@ -240,27 +230,6 @@ h1, h2, h3, h4, h5, h6 {
   color: #00c8f0;
   background: rgba(0, 200, 240, 0.05);
   transform: translateY(-2px);
-}
-
-/* ── Dashboard Card ── */
-.dashboard-card {
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 12px;
-  padding: 24px;
-  transition: border-color 0.2s ease, transform 0.3s ease;
-}
-.dashboard-card:hover {
-  border-color: rgba(0, 200, 240, 0.2);
-  transform: translateY(-2px);
-}
-
-/* ── Progress bar ── */
-.progress-bar-fill {
-  height: 100%;
-  border-radius: 9999px;
-  background: linear-gradient(90deg, #00aed4, #7c5cfc);
-  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* ── Acessibilidade: respeita quem prefere menos movimento ── */
